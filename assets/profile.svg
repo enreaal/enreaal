@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="424" viewBox="0 0 960 424" role="img" aria-labelledby="title desc">
+  <title id="title">Enrile — Agentic developer</title>
+  <desc id="desc">Terminal-inspired profile banner. Web and .NET development with Herdr for coding-agent workflows.</desc>
+  <defs>
+    <linearGradient id="surface" x2="1" y2="1">
+      <stop stop-color="#111724"/>
+      <stop offset="1" stop-color="#18132d"/>
+    </linearGradient>
+    <linearGradient id="signal" x2="1" y2="1">
+      <stop stop-color="#7cf4dd"/>
+      <stop offset="1" stop-color="#bba3ff"/>
+    </linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0V26" fill="none" stroke="#41385b" stroke-opacity=".56"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="958" height="422" rx="24" fill="url(#surface)" stroke="#51466b" stroke-width="2"/>
+  <path d="M2 55H958M2 348H958" stroke="#3d3852"/>
+  <g font-family="ui-monospace, Consolas, monospace">
+    <circle cx="30" cy="28" r="5" fill="#f98d9e"/>
+    <circle cx="49" cy="28" r="5" fill="#f4c887"/>
+    <circle cx="68" cy="28" r="5" fill="#7cf4dd"/>
+    <text x="91" y="34" font-size="17" fill="#baadc9">~/enreaal</text>
+    <text x="913" y="34" text-anchor="end" font-size="17" fill="#baadc9">github.com/enreaal</text>
+    <text x="48" y="118" font-size="21" fill="#7cf4dd">$ whoami</text>
+    <text x="44" y="211" font-size="98" font-weight="700" letter-spacing="-7" fill="#f8f4ff">Enrile</text>
+    <text x="48" y="264" font-size="37" font-weight="700" fill="#c6adff">Agentic developer</text>
+    <text x="49" y="308" font-size="21" fill="#d2c7e6">Websites, .NET apps &amp; coding agents</text>
+  </g>
+  <g transform="translate(657 80)">
+    <rect width="255" height="240" rx="16" fill="url(#grid)"/>
+    <ellipse cx="128" cy="120" rx="101" ry="49" transform="rotate(-30 128 120)" fill="none" stroke="#7862b3" stroke-width="1.5"/>
+    <ellipse cx="128" cy="120" rx="101" ry="49" transform="rotate(30 128 120)" fill="none" stroke="#7862b3" stroke-width="1.5"/>
+    <path d="M128 59 181 90v60l-53 31-53-31V90Z" fill="#19152d" stroke="url(#signal)" stroke-width="2"/>
+    <path d="m105 107 15 13-15 13m27 1h21" fill="none" stroke="url(#signal)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="46" cy="158" r="6" fill="#7cf4dd"/>
+    <circle cx="207" cy="161" r="5" fill="#bba3ff"/>
+    <circle cx="179" cy="52" r="4" fill="#f4c887"/>
+  </g>
+  <g font-family="ui-monospace, Consolas, monospace" font-size="20" text-anchor="middle" fill="#e8dfff">
+    <rect x="48" y="366" width="99" height="37" rx="8" fill="#263b40"/><text x="98" y="391">HERDR</text>
+    <rect x="158" y="366" width="84" height="37" rx="8" fill="#352952"/><text x="200" y="391">.NET</text>
+    <rect x="253" y="366" width="99" height="37" rx="8" fill="#352952"/><text x="303" y="391">ASTRO</text>
+    <rect x="363" y="366" width="143" height="37" rx="8" fill="#352952"/><text x="435" y="391">JAVASCRIPT</text>
+  </g>
+</svg>
