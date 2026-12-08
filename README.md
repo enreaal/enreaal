@@ -1,10 +1,10 @@
 # Hey, I'm Enrile 👋
 
 <a href="https://github.com/DenverCoder1/readme-typing-svg">
-  <img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;size=20&amp;color=8B5CF6&amp;width=360&amp;lines=Astro+%2F+JavaScript+%2F+.NET" alt="Astro, JavaScript, and .NET" width="360">
+  <img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;size=20&amp;color=8B5CF6&amp;width=360&amp;lines=Agentic+Developer;Astro+%2F+JavaScript+%2F+.NET" alt="Agentic developer working with Astro, JavaScript, and .NET" width="360">
 </a>
 
-We build websites and .NET apps.
+I'm an agentic developer. We build websites and .NET apps, and I use [Herdr](https://github.com/herdrdev/herdr) to manage coding agents in the terminal.
 
 ## Projects
 
